@@ -1,0 +1,17 @@
+# Tested with Python 3.13 and the newest versions of these packages (Dec 2026).
+# Minimum versions are given so the project also installs on Python 3.10 to 3.12.
+numpy>=1.24
+pandas>=2.0
+# The saved model was created with scikit-learn 1.9.1. On Python 3.10, if the model does not
+# load, run `python train.py` once to create it again.
+scikit-learn==1.9.1; python_version >= "3.11"
+scikit-learn>=1.4; python_version < "3.11"
+scipy>=1.10
+Pillow>=10.0
+matplotlib>=3.7
+seaborn>=0.13
+joblib>=1.3
+streamlit>=1.50
+pytest>=8.0
+# Optional: lets users draw a digit in the app instead of uploading one
+streamlit-drawable-canvas>=0.10
